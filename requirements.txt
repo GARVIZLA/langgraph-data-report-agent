@@ -1,0 +1,8 @@
+langgraph
+langchain-core
+langchain-groq
+langchain-google-genai
+psycopg2-binary
+pandas
+tabulate
+python-dotenv
